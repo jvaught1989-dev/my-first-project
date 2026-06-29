@@ -149,7 +149,7 @@ section:nth-child(even) {
 }
 
 .project__img {
-  width 100%
+  width: 100%;
   transition: all 500ms ease;
 }
 
@@ -162,7 +162,7 @@ section:nth-child(even) {
 }
 
 .project__wrapper:before {
-  content: ;
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
@@ -308,7 +308,7 @@ footer {
 /* Small Phones*/
 
 @media (max-width: 480px) {
-  .nav__link:not (:last-child) {
+  .nav__link:not:last-child {
     display: none;
   }
 
@@ -505,8 +505,7 @@ f
   }
 }
 
-<!DOCTYPE html>
-<html lang="en">
+
 
 <head>
   <meta charset="UTF-8">
